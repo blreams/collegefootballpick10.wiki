@@ -10,7 +10,7 @@ teams = Team.objects.all()
 
 Suppose I want a list of all the teams in the Team model that use 'Tigers' for the mascot.
 ```
-tiger_teams = Team.objects.filter(mascot='Tigers')
+bulldog_teams = Team.objects.filter(mascot='Bulldogs')
 ```
 
 
