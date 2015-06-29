@@ -3,7 +3,7 @@
 #### [The Models](The Models)
 #### The Views
 
-* [Start DB from scratch](Starting DB From Scratch)
+* [Start DB from scratch](Start DB From Scratch)
 * [Querying The Models](Querying)
 * [To-Do Items](ToDo)
 
