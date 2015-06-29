@@ -1,5 +1,5 @@
 # collegefootballpick10 Development wiki!
-## How To Get Setup
+## [How To Get Setup](How To Get Setup)
 
 ## The Models
 ## The Views
