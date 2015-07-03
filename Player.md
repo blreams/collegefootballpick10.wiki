@@ -3,4 +3,4 @@ The Player model is used to keep track of information about pool participants (b
 * public_name -- String, this is the player's name as it appears in the spreadsheet.
 * private_name -- String, this is the player's name as it will appear to registered Users on pool views.
 
-Refer to [Issue #15](Issue #15).
+Refer to [Issue #15](../../issues/15).
