@@ -1,1 +1,8 @@
-TBD
+##### [Year](Year)
+##### [Player](Player)
+##### [PlayerYear](PlayerYear)
+##### [Conference](Conference)
+##### [Team](Team)
+##### [Week](Week)
+##### [Game](Game)
+##### [Pick](Pick)
