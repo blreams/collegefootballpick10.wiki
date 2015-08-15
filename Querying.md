@@ -29,7 +29,7 @@ games = Game.objects.filter(week__year__yearnum=2014, week__weeknum=9)
 Another useful example, suppose I want to get a list of all the picks for 2014, Wk09, Game 10.
 ```
 # Here I am filtering through a foreignkey, and through a second foreignkey.
-picks = Pick.objects.filter(game__week__year__yearnum=2014, game__week__weeknum=9, game__game_num=10)
+picks = Pick.objects.filter(game__week__year__yearnum=2014, game__week__weeknum=9, game__gamenum=10)
 ```
 
 As you can see it is pretty simple to create queries that join data from models that are linked by some relationship.
