@@ -26,7 +26,7 @@ Installing python/pip depends on your environment:
 #### Start DB From Scratch
 So, you want to delete your DB and start from scratch? Here are the steps:
 
-1. Delete you DB (look for db.sqlite3 and remove it).
+1. Delete your DB (look for db.sqlite3 and remove it).
 2. Use migrate to create new blank DB.
     ```$ python manage.py migrate```
 3. Create a superuser so you can access admin.
