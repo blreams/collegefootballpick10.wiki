@@ -14,8 +14,8 @@ Run one specific test:
 I've only had success running functional tests on linux using phantomjs as the webdriver. Which means you must specify that as an environment variable (COLLEGEFOOTBALLPICK10_SELENIUM_WEBDRIVER = phantomjs). The actual procedure to run functional tests is remarkably similar to running unit tests.
 
 The following tool versions seem to work for me:
-1. selenium == 2.47.0
-2. phantomjs == 2.1.1 (installed the binary directly in /usr/local/bin)
+  1. selenium == 2.47.0
+  2. phantomjs == 2.1.1 (installed the binary directly in /usr/local/bin)
 
 Run all functional tests:
 * `python manage.py test functional_tests`
