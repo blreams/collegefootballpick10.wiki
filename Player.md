@@ -4,4 +4,4 @@ The Player model is used to keep track of information about pool participants (b
 * private_name -- String, this is the player's name as it will appear on private views to registered Users. This will be the player's first and last name and optional digits to make it unique if needed (ie. Byron Reams, Bob Miller, William Murphy, John Smith 1).
 * ss_name -- String, this is the player's name as it appears in the spreadsheet (or empty string if there is no history).
 
-Refer to [Issue #15](../../issues/15).
+Refer to [Issue #15](../issues/15).
