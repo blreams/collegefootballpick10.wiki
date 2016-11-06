@@ -24,11 +24,12 @@ Run one specific test:
 
 #### Some hints for debugging functional tests
 1. Use the python debugger.
-2. You can see the html using self.browser.page_source. This is really helpful if the server throws a 404 or 500 because I turned on DEBUG so you can see all the debug info django provides.
+2. You can look at the rendered html in self.browser.page_source. This is really helpful if the server throws a 404 or 500 because I turned on DEBUG so you can see all the debug info django provides.
 3. You can save the html as follows:
    1. `f = open('aaa.html', 'w')`
    2. `f.write(self.browser.page_source.encode('ascii', 'ignore'))`
    3. `f.close()`
+4. Sometimes the memcache can get in the way by serving up old renders from the cache when you would like to see an updated render, bypassing the cache. You can set the environment variable COLLEGEFOOTBALLPICK10_DISABLE_MEMCACHE to 'True'. This will effectively turn off memcache without affecting any of the APIs in the code.
 
 #### Other Testing Notes
 * Cygwin environment
