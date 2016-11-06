@@ -1,5 +1,5 @@
 #### Install python/pip
-I'm doing my development on a variety of platforms. I use cygwin under Windows for most of the new development just because I'm comfortable with it. With this setup I can run the development server, play with admin, and run unit tests. But I cannot reliably run functional tests that require selenium and phantomjs. For that I rely on a separate Ubuntu platform.
+I'm doing my development on a variety of platforms. I use cygwin under Windows for most of the new development just because I'm comfortable with it. With this setup I can run the development server, play with admin, and run unit/functional tests.
 
 Installing python/pip depends on your environment:
 * I'm using various versions of python 2.7
