@@ -1,5 +1,5 @@
 #### Unit Tests
-Unit tests can be run pretty much anywhere. I was able to run the successfully on cygwin and linux. The procedure is fairly simple.
+Unit tests can be run pretty much anywhere. I was able to run them successfully on cygwin and linux. The procedure is fairly simple.
 
 Run all unit tests:
 * `python manage.py test pick10.tests`
