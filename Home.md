@@ -4,7 +4,5 @@
 #### [The Views](The Views)
 #### [Running Tests](Running Tests)
 #### [Memcache Documentation](Memcache Documentation)
-
-* [Querying The Models](Querying)
-
-
+#### [Querying The Models](Querying)
+#### [Database Backup/Restore](DB Backup Restore)
