@@ -1,11 +1,13 @@
 So, you want to delete your DB and start from scratch? Here are the steps:
 
 1. Delete you DB (look for db.sqlite3 and remove it).
-2. Use migrate to create new blank DB.
+1. Use migrate to create new blank DB.
     ```$ python manage.py migrate```
-3. Create a superuser so you can access admin.
+1. Create cachetable.
+    ```$ python manage.py createcachetable```
+1. Create a superuser so you can access admin.
     ```$ python manage.py createsuperuser```
-4. Populate the DB (BEWARE, THIS CAN TAKE A LONG TIME)
+1. Populate the DB (BEWARE, THIS CAN TAKE A LONG TIME)
 
     ```$ python stage_history.py```
 
