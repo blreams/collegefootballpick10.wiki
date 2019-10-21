@@ -23,7 +23,7 @@ Installing python/pip depends on your environment:
 1. Activate your virtualenv
 2. `pip install -r requirements.txt`
 
-#### [[Start DB Using Cygwin|Start DB Using Cygwin]]
+#### [[Start DB Using Cygwin/sqlite3|Start DB Using Cygwin/sqlite3]]
 #### Start DB From Scratch
 So, you want to delete your DB and start from scratch? Here are the steps:
 
@@ -39,3 +39,19 @@ So, you want to delete your DB and start from scratch? Here are the steps:
         * ```>>> sh.main('2014') # This will only populate one year```
         * ```>>> sh.main([1997, 2000]) # This will only populate those two years```
         * ```>>> sh.main(range(2008, 2011)) # This will only populate 2008, 2009, 2010```
+
+#### [[Start DB Using Cygwin/mysql|Start DB Using Cygwin/mysql]]
+#### Start DB From Scratch
+So, you want to delete your DB and start from scratch? Here are the steps:
+
+1. I was able to get mysql running in cygwin. (see https://www.rafaelhart.com/2015/06/mysql-on-cygwin-2015/)
+2. Delete your DB (if you have one). 
+  1. start mysql
+  2. drop database collegefootballpick10;
+  3. create database collegefootballpick10;
+3. Use migrate to create new blank DB.
+    ```$ python manage.py migrate```
+  1. Have had some issues with this, sometimes mysql version specific.
+  2. In particular MariaDB (used in cygwin) creates incompatible datetime(6) SQL statements.
+  3. See https://simpleisbetterthancomplex.com/tutorial/2016/07/26/how-to-reset-migrations.html
+3. Use dbrestore to restore from a production backup.
